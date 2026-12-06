@@ -1,5 +1,7 @@
 # large-print-converter
 
+[![ci](https://github.com/andrew-myers-collab/large-print-converter/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/large-print-converter/actions/workflows/ci.yml)
+
 People with low vision often get notices and handouts in small print, and a large-print copy made by hand is slow and easy to get wrong. `lprint` converts Markdown or plain text into one large-print HTML file with font size and spacing presets. It checks the text-to-background contrast ratio with the WCAG 2.2 formula. It also reports heading and link problems that make a document hard to use. Python 3, standard library only.
 
 ## Quick start
